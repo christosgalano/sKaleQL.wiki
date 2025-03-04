@@ -1,4 +1,14 @@
-## 1. Using This Template
+This guide explains how to use GitHub features with the KQL Template Repository, including setting up authentication, running workflows, and accessing query results through GitHub Actions.
+
+## Table of Contents
+
+- [Using This Template](#using-this-template)
+- [Setting Secret Values](#setting-secret-values)
+- [Executing KQL Queries](#executing-kql-queries)
+- [Viewing Query Results](#viewing-query-results)
+- [Downloading Artifacts](#downloading-artifacts)
+
+## Using This Template
 
 To create a new repository using this template:
 
@@ -8,9 +18,7 @@ To create a new repository using this template:
 
 ![Using Template](/assets/images/github/use-template.png)
 
----
-
-## 2. Setting Secret Values
+## Setting Secret Values
 
 To configure the necessary secrets for the repository, set the following values:
 
@@ -28,9 +36,7 @@ To configure the necessary secrets for the repository, set the following values:
 
 ![Set Secrets](/assets/images/github/set-secrets.png)
 
----
-
-## 3. Executing KQL Queries
+## Executing KQL Queries
 
 1. Go to the **Actions** tab and select the **execute-queries** workflow.
 2. Click **Run workflow**.
@@ -39,9 +45,7 @@ To configure the necessary secrets for the repository, set the following values:
 
 ![Run Workflow](/assets/images/github/run-workflow.png)
 
----
-
-## 4. Viewing Query Results
+## Viewing Query Results
 
 1. Click on the workflow run to view the details.
 2. Click on the **Execute queries in <folder>** job.
@@ -51,9 +55,7 @@ To configure the necessary secrets for the repository, set the following values:
 
 ![Workflow Output](/assets/images/examples/workflow-output.png)
 
----
-
-## 5. Downloading Artifacts
+## Downloading Artifacts
 
 1. Go to the workflow run.
 2. Under **Artifacts**, click on **Query-Results**.

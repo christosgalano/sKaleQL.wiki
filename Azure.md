@@ -1,44 +1,66 @@
-In order to execute KQL queries to your log analytics workspace, you have to register a new app and assign relevant permissions.
+This guide explains how to configure the Azure resources required for the KQL Template Repository. You'll learn how to register an application, assign permissions, and set up federated credentials for GitHub Actions integration.
 
-## Step 1: Azure App Registration
+## Table of Contents
 
-1. Sign in Azure, and head to the [Application Registration Portal](https://portal.azure.com/#blade/Microsoft_AAD_IAM/ActiveDirectoryMenuBlade/RegisteredApps).
-2. Choose **New registration**.
-3. Then, choose a name and click **Register**.
+- [Azure App Registration](#azure-app-registration)
+- [Assign Log Analytics Workspace Permissions](#assign-log-analytics-workspace-permissions)
+- [Configure Federated Credentials for GitHub](#configure-federated-credentials-for-github)
+
+## Azure App Registration
+
+1. Sign in to the [Azure Portal](https://portal.azure.com/) and navigate to **Azure Active Directory** > **App registrations**.
+2. Click **New registration**.
+3. Enter a name for your application and click **Register**.
 
 > [!TIP]
-> Choose a comfortable, yet recognizable name for your application.
+> Choose a descriptive name that clearly identifies the purpose of this application.
 
-4. From the overview page of the app you created, note the Application ID (client) and Directory ID (tenant).
+4. From the overview page, note the **Application (client) ID** and **Directory (tenant) ID** for later use.
 
-## Step 2: Assign Log Analytics Workspace permissions
+![App Registration](/assets/images/azure/app-registration.jpg)
 
-1. Navigate to the **Log Analytics Workspace** you want to connect to your Github Actions.
-2. Choose **Access control (IAM)**.
-3. Choose **Add** and then, **Add role assignment**.
-4. In the **Role** tab, select the Log Analytics Reader role and click Next.
-5. On the **Members** tab, select **Assign access to User, group, or service principal**.
-6. Right to **Members**, click **Select members**. Search for the application name you created in `Step 1` and click **Select**.
-7. Then click **Review + assign**.
+---
+
+## Assign Log Analytics Workspace Permissions
+
+1. Navigate to the **Log Analytics Workspace** you want to use with your GitHub Actions.
+2. Click **Access control (IAM)**.
+3. Click **Add** > **Add role assignment**.
+4. In the **Role** tab, select **Log Analytics Reader** and click **Next**.
+5. On the **Members** tab, select **User, group, or service principal**.
+6. Click **Select members**, search for the application name created earlier, and click **Select**.
+7. Click **Review + assign** to complete the assignment.
 
 ![Role Assignment](/assets/images/azure/role-assignment.jpg)
 
-## Step 3: Assign federated credentials for Github
+---
+
+## Configure Federated Credentials for GitHub
 
 > [!IMPORTANT]
-> Make sure you have created the GitHub repository following this [guide](GitHub.md).
+> Ensure you have already created your GitHub repository using this template before proceeding.
 
-1. Under Manage, Clients & secrets choose the **Federated credentials** Tab.
-2. Choose **Add credentials** and from the Select scenario drop down menu, choose **GitHub Actions deploying Azure resources**.
+1. Return to your registered application in Azure Active Directory.
+2. Under **Manage**, click **Certificates & secrets**.
+3. Select the **Federated credentials** tab.
+4. Click **Add credential** and select **GitHub Actions deploying Azure resources**.
 
 ![Federated Credentials](/assets/images/azure/federated-credentials.jpg)
 
-3. Add all the required information:
+5. Enter the required information:
+   - **Organization**: Your GitHub organization/username
+   - **Repository**: The name of your KQL Template Repository
+   - **Entity type**: Select **Branch**
+   - **GitHub branch name**: Enter `main` (or your default branch)
+   - **Name**: Enter a descriptive name for this credential
+   - **Description**: Add optional details about this configuration
 
-- Organization (your GitHub organization name)
-- Repository (the name of your GitHub repository that will be assigned to materialize Actions)
-- Entity type (choose Branch)
-- Based on selection (type main)
+6. Review your entries and click **Add** to create the federated credential.
 
-4. Under **Credential details** choose a Name that would easily help identify these Federated credentials and add a description for your documentation.
-5. Make sure all information is correct and click **Add**.
+![Credential Details](/assets/images/azure/credential-details.jpg)
+
+---
+
+## Next Steps
+
+With your Azure setup complete, you can now [configure GitHub](GitHub.md#setting-secret-values) with the information you obtained.
