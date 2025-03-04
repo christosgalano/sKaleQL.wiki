@@ -177,3 +177,7 @@ This configuration executes `security-events.kql` with the following outputs:
 - Prints the results in JSONC format
 - Saves the full results in `logs/security-events.json` with GZip compression
 - Saves the results filtered by severity in separate files in the `alerts` directory
+
+## Next Steps
+
+Now that you understand how to configure the KQL queries, you can start creating your own configurations to customize the output and execution behavior. Proceed to the [usage guide](https://github.com/christosgalano/kql-template-repo/wiki/Usage).

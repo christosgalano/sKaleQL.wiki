@@ -65,3 +65,7 @@ To configure the necessary secrets for the repository, set the following values:
 <p align="center">
   <img src="assets/images/examples/workflow-artifact.png" alt="Workflow Artifact">
 </p>
+
+## Next Steps
+
+With your GitHub setup complete, you can now familiarize yourself with the [configuration options](https://github.com/christosgalano/kql-template-repo/wiki/Configuration).
