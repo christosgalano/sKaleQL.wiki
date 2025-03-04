@@ -53,4 +53,4 @@ This guide explains how to configure the Azure resources required for the KQL Te
 
 ## Next Steps
 
-With your Azure setup complete, you can now [configure GitHub](GitHub.md#setting-secret-values) with the information you obtained.
+With your Azure setup complete, you can now [configure GitHub](https://github.com/christosgalano/kql-template-repo/wiki/GitHub#setting-secret-values) with the information you obtained.
