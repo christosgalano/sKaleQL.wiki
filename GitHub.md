@@ -43,6 +43,21 @@ To configure the necessary secrets for the repository, set the following values:
 
 ## 4. Viewing Query Results
 
+1. Click on the workflow run to view the details.
+2. Click on the **Execute queries in <folder>** job.
+3. Click on the **Execute queries** step.
+
+![Workflow Running](/assets/images/examples/workflow-running.png)
+
+![Workflow Output](/assets/images/examples/workflow-output.png)
+
 ---
 
 ## 5. Downloading Artifacts
+
+1. Go to the workflow run.
+2. Under **Artifacts**, click on **Query-Results**.
+
+![Workflow Overview](/assets/images/examples/workflow-overview.png)
+
+![Workflow Artifact](/assets/images/examples/workflow-artifact.png)
