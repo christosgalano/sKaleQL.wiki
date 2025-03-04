@@ -18,68 +18,14 @@ This repository serves as a template for organizing and executing KQL queries wi
 - **Automation**: GitHub Actions workflow for scheduled query execution
 - **Local Execution**: Run queries from your development environment
 
-## Quick Start
-
-1. **Create your repository** using this template
-2. **Configure Azure** access for your queries
-3. **Set up GitHub** secrets for authentication
-4. **Execute queries** via GitHub Actions or locally
-5. **Review results** in your preferred format
-
 ## Documentation
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <a href="Azure">
-          <i class="fa fa-cloud" style="font-size: 2em; color: #0078D4;"></i>
-          <br />Azure Setup
-        </a>
-      </td>
-      <td align="center">
-        <a href="GitHub">
-          <i class="fab fa-github" style="font-size: 2em;"></i>
-          <br />GitHub Setup
-        </a>
-      </td>
-      <td align="center">
-        <a href="Configuration">
-          <i class="fa fa-cog" style="font-size: 2em;"></i>
-          <br />Configuration
-        </a>
-      </td>
-      <td align="center">
-        <a href="Usage">
-          <i class="fa fa-book" style="font-size: 2em;"></i>
-          <br />Usage Guide
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+For detailed information on using this repository, refer to:
 
-## Example Configuration
-
-```yaml
-version: '1.0'
-
-queries:
-  - file: 'security-events.kql'
-    output:
-      - format: table  # Console output in table format
-        query: >-
-          [].{
-            Time: TimeGenerated,
-            Event: EventID,
-            Computer: Computer,
-            Account: Account
-          }[:10]
-
-      - format: json   # Complete data in JSON file
-        file: 'query-results/security-events.json'
-        compression: gzip
-```
+- [Azure Guide](https://github.com/christosgalano/kql-template-repo/wiki/Azure): Azure setup
+- [GitHub Guide](https://github.com/christosgalano/kql-template-repo/wiki/GitHub): GitHub Actions setup
+- [Configuration Guide](https://github.com/christosgalano/kql-template-repo/wiki/Configuration): KQL config file format and options
+- [Usage Guide](https://github.com/christosgalano/kql-template-repo/wiki/Usage): General usage instructions
 
 ## Getting Help
 
@@ -87,4 +33,4 @@ If you encounter any issues or have questions about using this repository, pleas
 
 - The detailed documentation linked above
 - [GitHub Issues](https://github.com/christosgalano/kql-template-repo/issues)
-- Contributing guidelines in the repository's [CONTRIBUTING.md]() file
+- Contributing guidelines in the repository's [CONTRIBUTING.md](https://github.com/christosgalano/kql-template-repo/blob/main/CONTRIBUTING.md) file
