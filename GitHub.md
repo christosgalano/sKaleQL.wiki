@@ -1,5 +1,3 @@
-# GitHub Guide
-
 ## 1. Using This Template
 
 To create a new repository using this template:

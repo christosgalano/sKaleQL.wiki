@@ -1,5 +1,3 @@
-# Configuration Guide
-
 This guide explains how to use the `.kql-config.yaml` configuration file to control the execution of KQL queries in the repository. The configuration follows the schema defined in `kql-config-schema.json`.
 
 ## Table of Contents

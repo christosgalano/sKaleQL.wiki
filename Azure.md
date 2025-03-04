@@ -1,5 +1,3 @@
-# Azure Guide
-
 In order to execute KQL queries to your log analytics workspace, you have to register a new app and assign relevant permissions.
 
 ## Step 1: Azure App Registration
