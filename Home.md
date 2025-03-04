@@ -1,10 +1,4 @@
-# KQL Template Repository
-
-<div align="center">
-  <img src="assets/images/logo.png" alt="KQL Template Repository Logo" width="150">
-</div>
-
-Welcome to the KQL Template Repository! This project provides a structured and efficient way to manage, execute, and organize Kusto Query Language (KQL) queries against Azure Log Analytics workspaces.
+Welcome to the **KQL Template Repository**! This project provides a structured and efficient way to manage, execute, and organize Kusto Query Language (KQL) queries against Azure Log Analytics workspaces.
 
 ## Overview
 
