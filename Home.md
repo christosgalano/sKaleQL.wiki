@@ -27,4 +27,4 @@ If you encounter any issues or have questions about using this repository, pleas
 
 - The detailed documentation linked above
 - [GitHub Issues](https://github.com/christosgalano/kql-template-repo/issues)
-- Contributing guidelines in the repository's [CONTRIBUTING.md](https://github.com/christosgalano/kql-template-repo/blob/main/CONTRIBUTING.md) file
+- Contributing guidelines in the repository's [CONTRIBUTING](https://github.com/christosgalano/kql-template-repo/blob/main/CONTRIBUTING.md) guidelines
