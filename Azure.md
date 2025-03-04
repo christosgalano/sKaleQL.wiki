@@ -17,10 +17,6 @@ This guide explains how to configure the Azure resources required for the KQL Te
 
 4. From the overview page, note the **Application (client) ID** and **Directory (tenant) ID** for later use.
 
-![App Registration](assets/images/azure/app-registration.jpg)
-
----
-
 ## Assign Log Analytics Workspace Permissions
 
 1. Navigate to the **Log Analytics Workspace** you want to use with your GitHub Actions.
@@ -32,8 +28,6 @@ This guide explains how to configure the Azure resources required for the KQL Te
 7. Click **Review + assign** to complete the assignment.
 
 ![Role Assignment](assets/images/azure/role-assignment.jpg)
-
----
 
 ## Configure Federated Credentials for GitHub
 
@@ -56,10 +50,6 @@ This guide explains how to configure the Azure resources required for the KQL Te
    - **Description**: Add optional details about this configuration
 
 6. Review your entries and click **Add** to create the federated credential.
-
-![Credential Details](assets/images/azure/credential-details.jpg)
-
----
 
 ## Next Steps
 
