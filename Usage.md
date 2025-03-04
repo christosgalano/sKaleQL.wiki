@@ -42,7 +42,7 @@ queries:
         compression: gzip
 ```
 
-📌 **Why this setup?**
+**Why this setup?**
 
 - Ensures results are displayed in the workflow logs
 - Stores complete results as artifacts
@@ -80,7 +80,7 @@ python .github/scripts/kql_query_executor/main.py \
   -s kql-config-schema.json
 ```
 
-📌 **Command-line Options:**
+**Command-line Options:**
 
 - `-w, --workspace-id` (required): Azure Log Analytics workspace ID
 - `-f, --folder` (required): Folder containing KQL queries
