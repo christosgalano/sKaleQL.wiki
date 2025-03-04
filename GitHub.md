@@ -62,4 +62,6 @@ To configure the necessary secrets for the repository, set the following values:
 
 ![Workflow Overview](assets/images/examples/workflow-overview.png)
 
-![Workflow Artifact](assets/images/examples/workflow-artifact.png)
+<p align="center">
+  <img src="assets/images/examples/workflow-artifact.png" alt="Workflow Artifact">
+</p>

@@ -103,7 +103,7 @@ cat query-results/security-events/high-severity.json
 ![Python Script - Console Output](/assets/images/examples/python-console-light.png)
 
 <p align="center">
-  <img src="../assets/images/examples/python-file-light.png" alt="Python Script - File Output">
+  <img src="assets/images/examples/python-file-light.png" alt="Python Script - File Output">
 </p>
 
 ---
