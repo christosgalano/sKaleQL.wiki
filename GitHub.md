@@ -16,7 +16,7 @@ To create a new repository using this template:
 2. Click **Use this template**.
 3. Select **Create a new repository**.
 
-![Using Template](/assets/images/github/use-template.png)
+![Using Template](assets/images/github/use-template.png)
 
 ## Setting Secret Values
 
@@ -34,7 +34,7 @@ To configure the necessary secrets for the repository, set the following values:
 3. Enter the name and value of the secret.
 4. Click **Add secret**.
 
-![Set Secrets](/assets/images/github/set-secrets.png)
+![Set Secrets](assets/images/github/set-secrets.png)
 
 ## Executing KQL Queries
 
@@ -43,7 +43,7 @@ To configure the necessary secrets for the repository, set the following values:
 3. Enter the folder containing the KQL queries relative to `library` (e.g., `device`).
 4. Click **Run workflow**.
 
-![Run Workflow](/assets/images/github/run-workflow.png)
+![Run Workflow](assets/images/github/run-workflow.png)
 
 ## Viewing Query Results
 
@@ -51,15 +51,15 @@ To configure the necessary secrets for the repository, set the following values:
 2. Click on the **Execute queries in <folder>** job.
 3. Click on the **Execute queries** step.
 
-![Workflow Running](/assets/images/examples/workflow-running.png)
+![Workflow Running](assets/images/examples/workflow-running.png)
 
-![Workflow Output](/assets/images/examples/workflow-output.png)
+![Workflow Output](assets/images/examples/workflow-output.png)
 
 ## Downloading Artifacts
 
 1. Go to the workflow run.
 2. Under **Artifacts**, click on **Query-Results**.
 
-![Workflow Overview](/assets/images/examples/workflow-overview.png)
+![Workflow Overview](assets/images/examples/workflow-overview.png)
 
-![Workflow Artifact](/assets/images/examples/workflow-artifact.png)
+![Workflow Artifact](assets/images/examples/workflow-artifact.png)
