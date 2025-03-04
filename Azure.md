@@ -17,7 +17,7 @@ This guide explains how to configure the Azure resources required for the KQL Te
 
 4. From the overview page, note the **Application (client) ID** and **Directory (tenant) ID** for later use.
 
-![App Registration](/assets/images/azure/app-registration.jpg)
+![App Registration](assets/images/azure/app-registration.jpg)
 
 ---
 
@@ -31,7 +31,7 @@ This guide explains how to configure the Azure resources required for the KQL Te
 6. Click **Select members**, search for the application name created earlier, and click **Select**.
 7. Click **Review + assign** to complete the assignment.
 
-![Role Assignment](/assets/images/azure/role-assignment.jpg)
+![Role Assignment](assets/images/azure/role-assignment.jpg)
 
 ---
 
@@ -45,7 +45,7 @@ This guide explains how to configure the Azure resources required for the KQL Te
 3. Select the **Federated credentials** tab.
 4. Click **Add credential** and select **GitHub Actions deploying Azure resources**.
 
-![Federated Credentials](/assets/images/azure/federated-credentials.jpg)
+![Federated Credentials](assets/images/azure/federated-credentials.jpg)
 
 5. Enter the required information:
    - **Organization**: Your GitHub organization/username
@@ -57,7 +57,7 @@ This guide explains how to configure the Azure resources required for the KQL Te
 
 6. Review your entries and click **Add** to create the federated credential.
 
-![Credential Details](/assets/images/azure/credential-details.jpg)
+![Credential Details](assets/images/azure/credential-details.jpg)
 
 ---
 
