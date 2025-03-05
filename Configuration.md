@@ -21,7 +21,7 @@ The configuration file supports the following fields:
 - **version** *(string, optional)*: Defines the schema version.
 - **queries** *(array, optional)*: Individual query configurations with specific execution settings (see [Query Configuration](#query-configuration) for details).
 
-> ![!IMPORTANT]
+> [!IMPORTANT]
 > If `queries` is specified in the configuration file, only the queries listed will be executed.
 
 ### Query Configuration
