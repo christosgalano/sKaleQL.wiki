@@ -21,6 +21,10 @@ For detailed information on using this repository, refer to:
 - [Configuration Guide](https://github.com/christosgalano/kql-template-repo/wiki/Configuration): KQL config file format and options
 - [Usage Guide](https://github.com/christosgalano/kql-template-repo/wiki/Usage): General usage instructions
 
+## Feedback
+
+Found a bug or have an idea for improvement? Refer to the [Feedback Guide](https://github.com/christosgalano/kql-template-repo/wiki/Feedback) for instructions on how to report issues or suggest features.
+
 ## Getting Help
 
 If you encounter any issues or have questions about using this repository, please check:
