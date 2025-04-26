@@ -1,4 +1,4 @@
-Welcome to the **KQL Template Repository**! This project provides a structured and efficient way to manage, execute, and organize Kusto Query Language (KQL) queries against Azure Log Analytics workspaces.
+Welcome to **sKaleQL**! This project provides a structured and efficient way to manage, execute, and organize Kusto Query Language (KQL) queries against Azure Log Analytics workspaces.
 
 ## Overview
 

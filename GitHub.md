@@ -1,4 +1,4 @@
-This guide explains how to use GitHub features with the KQL Template Repository, including setting up authentication, running workflows, and accessing query results through GitHub Actions.
+This guide explains how to use GitHub features with sKaleQL, including setting up authentication, running workflows, and accessing query results through GitHub Actions.
 
 ## Table of Contents
 

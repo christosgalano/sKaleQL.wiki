@@ -1,4 +1,4 @@
-This guide explains how to use the KQL Template Repository for executing KQL queries and handling their outputs.
+This guide explains how to use sKaleQL for executing KQL queries and handling their outputs.
 
 ## Table of Contents
 

@@ -1,4 +1,4 @@
-This guide explains how to configure the Azure resources required for the KQL Template Repository. You'll learn how to register an application, assign permissions, and set up federated credentials for GitHub Actions integration.
+This guide explains how to configure the Azure resources required for sKaleQL. You'll learn how to register an application, assign permissions, and set up federated credentials for GitHub Actions integration.
 
 ## Table of Contents
 
@@ -43,7 +43,7 @@ This guide explains how to configure the Azure resources required for the KQL Te
 
 5. Enter the required information:
    - **Organization**: Your GitHub organization/username
-   - **Repository**: The name of your KQL Template Repository
+   - **Repository**: The name of your KQL repository
    - **Entity type**: Select **Branch**
    - **GitHub branch name**: Enter `main` (or your default branch)
    - **Name**: Enter a descriptive name for this credential
